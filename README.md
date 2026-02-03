@@ -1,6 +1,6 @@
 # 🚀 Hi, I'm Luis Mateo
 
-I am an **Aerospace Engineering** student at the **University of Central Florida** (Minor in Computer Science) with a passion for **Embedded Systems**, **Software Engineering**, and **Control Systems**. My work spans from atmospheric laser propagation research to hybrid rocket payload software.
+I am an **Aerospace Engineering** student at the **University of Central Florida** with a Minor in Computer Science with a passion for **Embedded Systems**, **Software Engineering**, and **Control Systems**. My work spans from atmospheric laser propagation research to hybrid rocket payload software.
 
 ---
 
